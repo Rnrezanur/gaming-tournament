@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard | GameArena</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Orbitron', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-white flex">
+
+<!-- Sidebar -->
+<aside class="w-64 bg-gray-800 min-h-screen p-6 hidden md:block">
+    <h1 class="text-2xl font-bold text-green-400 mb-10">GameArena</h1>
+    <nav class="space-y-6">
+        <a href="#" class="block hover:text-green-400">Dashboard</a>
+        <a href="#" class="block hover:text-green-400">Tournaments</a>
+        <a href="#" class="block hover:text-green-400">Players</a>
+        <a href="#" class="block hover:text-green-400">Matches</a>
+        <a href="#" class="block hover:text-green-400">Logout</a>
+    </nav>
+</aside>
+
+<!-- Main Content -->
+<div class="flex-1 p-8">
+
+    <!-- Header -->
+    <div class="flex justify-between items-center mb-10">
+        <h2 class="text-3xl font-bold">Admin Dashboard</h2>
+        <div class="bg-gray-800 px-4 py-2 rounded-lg">
+            Admin
+        </div>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="grid md:grid-cols-3 gap-6 mb-10">
+
+        <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+            <h3 class="text-gray-400 mb-2">Total Players</h3>
+            <p class="text-3xl font-bold text-green-400">128</p>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+            <h3 class="text-gray-400 mb-2">Active Tournaments</h3>
+            <p class="text-3xl font-bold text-purple-400">5</p>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+            <h3 class="text-gray-400 mb-2">Total Revenue</h3>
+            <p class="text-3xl font-bold text-blue-400">$2,450</p>
+        </div>
+
+    </div>
+
+    <!-- Recent Registrations Table -->
+    <div class="bg-gray-800 rounded-xl shadow-lg p-6 mb-10">
+        <h3 class="text-xl font-bold mb-6">Recent Registrations</h3>
+
+        <div class="overflow-x-auto">
+            <table class="w-full text-left">
+                <thead>
+                    <tr class="bg-gray-700">
+                        <th class="p-4">Player</th>
+                        <th class="p-4">Tournament</th>
+                        <th class="p-4">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-b border-gray-700 hover:bg-gray-700">
+                        <td class="p-4">ShadowX</td>
+                        <td class="p-4">Valorant Pro Cup</td>
+                        <td class="p-4 text-green-400">Confirmed</td>
+                    </tr>
+                    <tr class="border-b border-gray-700 hover:bg-gray-700">
+                        <td class="p-4">Reaper99</td>
+                        <td class="p-4">PUBG Battle Royale</td>
+                        <td class="p-4 text-yellow-400">Pending</td>
+                    </tr>
+                    <tr class="hover:bg-gray-700">
+                        <td class="p-4">GhostRider</td>
+                        <td class="p-4">Free Fire Masters</td>
+                        <td class="p-4 text-green-400">Confirmed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Chart Section (UI Only) -->
+    <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+        <h3 class="text-xl font-bold mb-6">Tournament Participation</h3>
+        <div class="h-40 bg-gray-700 rounded-lg flex items-center justify-center text-gray-400">
+            Chart Placeholder (You can add Chart.js later)
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
